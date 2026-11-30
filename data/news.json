@@ -1,6 +1,206 @@
 {
-  "updated_at": "2026-11-30 09:00 KST",
+  "updated_at": "2026-11-30 16:59 KST",
   "items": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "title": "투자자들은 GE Vernova(GEV)의 실적 전망 상향 조정과 자사주 매입 소식에 어떻게 반응하고 있는가 - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDN6ZHdhaE42Z0hRdkh5ZWJ2VlV1SmdNS1hxdjgzeHNmZVhvSEdJR204MlFLUWxQR3ltLTlndFdPZWFWWmU5aWNkNGN2ZWhWcENiY0JCNjlsNVprLXRQNGJINUYxNGVoTkJYcnk0bGg5RG96eUwyQ1pQQVhIdGYxb2IxN1N4bjdINlB3RHFXVDdvU1RxYUxJMzh30gGaAUFVX3lxTE9MM3pkd2FoTjZnSFF2SHllYnZWVXVKZ01LWHF2ODN4c2ZlWG9IR0lHbTgyUUtRbFBHeW0tOWd0V09lYVZaZTlpY2Q0Y3ZlaFZwQ2JjQkI2OWw1WmstdFA0Ykg1RjE0ZWhOQlhyeTRsaDlEb3p5TDJDWlBBWEh0ZjFvYjE3U3huN0g2UHdEcVdUN29TVHFhTEkzOHc?oc=5",
+      "source": "Simply Wall St",
+      "published": "11-30 15:09",
+      "published_iso": "2026-11-30T06:09:42+00:00",
+      "age": "1시간 전"
+    },
+    {
+      "ticker": "458730",
+      "name": "TIGER 미국배당다우존스",
+      "title": "변동성 장세 속 'TIGER 미국배당다우존스 시리즈' 적립식 투자로 다시 주목 - 오피니언뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUeGlrS3ZnZ3hETDlnaXgtMnRpTG1zeWx2blpnNlljTHZHRk02X2YzcUJWa3RZazdxdU1MR0c4QjdLTF9MaEJEeFd3XzZEWDlvcmMxX1g0R01lWmRvSmFvMk13LXpVcW9jeWVqVjhMMVh2UQ?oc=5",
+      "source": "오피니언뉴스",
+      "published": "11-30 14:36",
+      "published_iso": "2026-11-30T05:36:01+00:00",
+      "age": "2시간 전"
+    },
+    {
+      "ticker": "QQQM",
+      "name": "Invesco NASDAQ 100 ETF",
+      "title": "미래에셋자산운용, 'TIGER 미국3개지수액티브'…미국대표 3종 지수 ‘한 번에’ - 백세시대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KX3ZSdFRrYjF4NEpVZWxYQjZWUzYwMmdmWm1OeU9LOHV1NE5VMUl3Zm1CWkJkQVloN2FfZnFWc1JGeTk0UGRUV2NMNTZhaVdUOXoyMkd6bzNiZlg1QXQ5R0doZUdlWGktUzFV?oc=5",
+      "source": "백세시대",
+      "published": "11-30 14:21",
+      "published_iso": "2026-11-30T05:21:23+00:00",
+      "age": "2시간 전"
+    },
+    {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "title": "미래에셋자산운용, 'TIGER 미국3개지수액티브'…미국대표 3종 지수 ‘한 번에’ - 백세시대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KX3ZSdFRrYjF4NEpVZWxYQjZWUzYwMmdmWm1OeU9LOHV1NE5VMUl3Zm1CWkJkQVloN2FfZnFWc1JGeTk0UGRUV2NMNTZhaVdUOXoyMkd6bzNiZlg1QXQ5R0doZUdlWGktUzFV?oc=5",
+      "source": "백세시대",
+      "published": "11-30 14:21",
+      "published_iso": "2026-11-30T05:21:23+00:00",
+      "age": "2시간 전"
+    },
+    {
+      "ticker": "458730",
+      "name": "TIGER 미국배당다우존스",
+      "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’ - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yeWRVMkRXWTdZVTUyTWJjVno4QUp1UWF1Y3dtckF4QnNTQ0JQeHU2VkZYUHJmLVV1eHZEYXpNUi1xY0NNSFRSYlVvdnI3LUQ0dHc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "11-30 13:31",
+      "published_iso": "2026-11-30T04:31:32+00:00",
+      "age": "3시간 전"
+    },
+    {
+      "ticker": "QQQM",
+      "name": "Invesco NASDAQ 100 ETF",
+      "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’ - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yeWRVMkRXWTdZVTUyTWJjVno4QUp1UWF1Y3dtckF4QnNTQ0JQeHU2VkZYUHJmLVV1eHZEYXpNUi1xY0NNSFRSYlVvdnI3LUQ0dHc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "11-30 13:31",
+      "published_iso": "2026-11-30T04:31:32+00:00",
+      "age": "3시간 전"
+    },
+    {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’ - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yeWRVMkRXWTdZVTUyTWJjVno4QUp1UWF1Y3dtckF4QnNTQ0JQeHU2VkZYUHJmLVV1eHZEYXpNUi1xY0NNSFRSYlVvdnI3LUQ0dHc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "11-30 13:31",
+      "published_iso": "2026-11-30T04:31:32+00:00",
+      "age": "3시간 전"
+    },
+    {
+      "ticker": "489250",
+      "name": "KODEX 미국배당다우존스",
+      "title": "\"20만원 들던 투자, 1만원이면 된다\"…미래에셋의 ETF 승부수 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90alV6X0dHaHhCMmhCS1NvZmpwM05IdWdENlRJTjRWdW5RSlQwYk1EY1Y3dE5reTE5S2VJSnpsLWJwYVJqeVVkSHRqbGtudFlWdHlIYTlqY29KUQ?oc=5",
+      "source": "한국경제",
+      "published": "11-30 12:44",
+      "published_iso": "2026-11-30T03:44:39+00:00",
+      "age": "4시간 전"
+    },
+    {
+      "ticker": "379780",
+      "name": "RISE 미국S&P500",
+      "title": "미래에셋자산운용, 美 3개 지수 한 번에 담는 ETF 출시…의미는? - 초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJbGc4c3FSRXZudHFaQ0JrUHA2UnRTZjlQNHBLc2FXdXNsdjhSeE9LcmFyRG9CSG44SXhqRjlLSm5qMnVra3I5RG5CQlkyWWtLTnZnVzJwN2xMOElYVzJadFZyNmxxbk5EdXFjc2l2TnRjQ1nSAXNBVV95cUxQSWxnOHNxUkV2bnRxWkNCa1BwNlJ0U2Y5UDRwS3NhV3VzbHY4UnhPS3JhckRvQkhuOEl4akY5S0puajJ1a2tyOURuQkJZMllrS052Z1cycDdsTDhJWFcyWnRWcjZscW5ORHVxY3Npdk50Y0NZ?oc=5",
+      "source": "초이스경제",
+      "published": "11-30 12:40",
+      "published_iso": "2026-11-30T03:40:54+00:00",
+      "age": "4시간 전"
+    },
+    {
+      "ticker": "368590",
+      "name": "RISE 미국나스닥100",
+      "title": "미래에셋자산운용, 美 3개 지수 한 번에 담는 ETF 출시…의미는? - 초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJbGc4c3FSRXZudHFaQ0JrUHA2UnRTZjlQNHBLc2FXdXNsdjhSeE9LcmFyRG9CSG44SXhqRjlLSm5qMnVra3I5RG5CQlkyWWtLTnZnVzJwN2xMOElYVzJadFZyNmxxbk5EdXFjc2l2TnRjQ1nSAXNBVV95cUxQSWxnOHNxUkV2bnRxWkNCa1BwNlJ0U2Y5UDRwS3NhV3VzbHY4UnhPS3JhckRvQkhuOEl4akY5S0puajJ1a2tyOURuQkJZMllrS052Z1cycDdsTDhJWFcyWnRWcjZscW5ORHVxY3Npdk50Y0NZ?oc=5",
+      "source": "초이스경제",
+      "published": "11-30 12:40",
+      "published_iso": "2026-11-30T03:40:54+00:00",
+      "age": "4시간 전"
+    },
+    {
+      "ticker": "489250",
+      "name": "KODEX 미국배당다우존스",
+      "title": "미래에셋자산운용, 美 3개 지수 한 번에 담는 ETF 출시…의미는? - 초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJbGc4c3FSRXZudHFaQ0JrUHA2UnRTZjlQNHBLc2FXdXNsdjhSeE9LcmFyRG9CSG44SXhqRjlLSm5qMnVra3I5RG5CQlkyWWtLTnZnVzJwN2xMOElYVzJadFZyNmxxbk5EdXFjc2l2TnRjQ1nSAXNBVV95cUxQSWxnOHNxUkV2bnRxWkNCa1BwNlJ0U2Y5UDRwS3NhV3VzbHY4UnhPS3JhckRvQkhuOEl4akY5S0puajJ1a2tyOURuQkJZMllrS052Z1cycDdsTDhJWFcyWnRWcjZscW5ORHVxY3Npdk50Y0NZ?oc=5",
+      "source": "초이스경제",
+      "published": "11-30 12:40",
+      "published_iso": "2026-11-30T03:40:54+00:00",
+      "age": "4시간 전"
+    },
+    {
+      "ticker": "QQQM",
+      "name": "Invesco NASDAQ 100 ETF",
+      "title": "[현장] S&P·나스닥에 배당 더했다…미래에셋 ‘3개지수 ETF’ 출격 - 뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01NE1sOVJyNTJPbm0xVFpnck1XbERodmtUX3ZmTGJFLXJYSDYxUWVvV0FES0RRb3NGLUpfMjduVG12TjhFRDVKR2lzSGNOanE4andYaUpfYXlSaWhjYmtGV1NUd2NMNnBDbER0QQ?oc=5",
+      "source": "뉴시안",
+      "published": "11-30 12:37",
+      "published_iso": "2026-11-30T03:37:00+00:00",
+      "age": "4시간 전"
+    },
+    {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "title": "미래에셋자운용, 미국 대표 3개 지수 담은 ETF 출시…4대4대2 분산투자 - 직썰",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TTHhVczZ0VzhLOGNWVGtrVzZzb2pmUGlZLWZ4VC1SVkhKckdUVnN5TWk0bGVHTU5PSVUtQ2dPSlh4bV9xTkdEVFhkLVBIRnJ2Y3IzRUk1RFNuT1AtWV9kYWpVZkIzQWlJOTAxNdIBbEFVX3lxTE5TTHhVczZ0VzhLOGNWVGtrVzZzb2pmUGlZLWZ4VC1SVkhKckdUVnN5TWk0bGVHTU5PSVUtQ2dPSlh4bV9xTkdEVFhkLVBIRnJ2Y3IzRUk1RFNuT1AtWV9kYWpVZkIzQWlJOTAxNQ?oc=5",
+      "source": "직썰",
+      "published": "11-30 11:35",
+      "published_iso": "2026-11-30T02:35:30+00:00",
+      "age": "5시간 전"
+    },
+    {
+      "ticker": "379780",
+      "name": "RISE 미국S&P500",
+      "title": "다우존스·S&P500·나스닥을 한 바구니에 - 스마트투데이",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HNUk3QnhSZGR2eVR0aHJ3V0dYckx1eVhGNUQ1UE5vbFlJeUpoNnpmUTJOOGhMeFpVRDM0OVVMOHNZdFdtbkpQS19oRFRiLXJIUUVfMTlzdF80WXJJdTJN?oc=5",
+      "source": "스마트투데이",
+      "published": "11-30 11:28",
+      "published_iso": "2026-11-30T02:28:00+00:00",
+      "age": "5시간 전"
+    },
+    {
+      "ticker": "QQQM",
+      "name": "Invesco NASDAQ 100 ETF",
+      "title": "미래에셋, 美대표 3개 지수 한 번에 담는 'TIGER 미국3개지수액티브' 출시 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2bFZQMHVMdVljTi12cVYtZDlTbm9ndmZHay1UY0RQS1lWUV9xdy1MOXAzUW9abUpFU250SXNFNEpXVG5ISF9vbm03cHRuZGk4U0tUdS11VEFTZWQ5T0ZkUNIBeEFVX3lxTE4zSGdheVU1X01KdngwUXk3UFFLVDFGU2d1NEpUQUtabVIwUU5RbnZ0V0FfRjNyRTVHQkVULUhScUZyTGxORVNucEFNV2l2VmUtMWdRSTczR0hhQVBDSUVwM2tjeDVVSndlSmRJWmliblh2MVdhSXRYNg?oc=5",
+      "source": "뉴시스",
+      "published": "11-30 10:30",
+      "published_iso": "2026-11-30T01:30:51+00:00",
+      "age": "6시간 전"
+    },
+    {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "title": "미래에셋, 美대표 3개 지수 한 번에 담는 'TIGER 미국3개지수액티브' 출시 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2bFZQMHVMdVljTi12cVYtZDlTbm9ndmZHay1UY0RQS1lWUV9xdy1MOXAzUW9abUpFU250SXNFNEpXVG5ISF9vbm03cHRuZGk4U0tUdS11VEFTZWQ5T0ZkUNIBeEFVX3lxTE4zSGdheVU1X01KdngwUXk3UFFLVDFGU2d1NEpUQUtabVIwUU5RbnZ0V0FfRjNyRTVHQkVULUhScUZyTGxORVNucEFNV2l2VmUtMWdRSTczR0hhQVBDSUVwM2tjeDVVSndlSmRJWmliblh2MVdhSXRYNg?oc=5",
+      "source": "뉴시스",
+      "published": "11-30 10:30",
+      "published_iso": "2026-11-30T01:30:51+00:00",
+      "age": "6시간 전"
+    },
+    {
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp. Class A",
+      "title": "모나미, FX ZETA PEAK 0.3mm 출시…필기선 라인업 확대 - 스페셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxT3oxeURaei11ejN0V3h5X0JSOEZ4SDI3QUpWVWtEa1RRWFdIbnhhS2NLa1R0OXVhZFpHNzlJbXVXZDAzcDVlZk9IMWRZQjVCVHZBY2Zfa2dJY0Yzdl9CVWM4ZGc0U2tXRFRwTUNVSzRlSVk?oc=5",
+      "source": "스페셜타임스",
+      "published": "11-30 10:30",
+      "published_iso": "2026-11-30T01:30:06+00:00",
+      "age": "6시간 전"
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation",
+      "title": "AI 피난처 된 월마트·코스트코, 과열 국면…스페이스X·마이크론은 저평가 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZmdmdkwwY0RZU1ZORGdkWngxZGZiOWZRUG9QbG5OYTZwcjdCSkp1eTU3Sll5dFhpaWxWZ3JNUFgtSC1wVjBYRkhELTY1Rl9mQlY4RWVud2ZkMG1NWmJPOTEtWVp3bTZ4UVdtUllyRHNFbHpt0gF0QVVfeXFMUG9mZ2Z2TDBjRFlTVk5EZ2RaeDFkZmI5ZlFQb1Bsbk5hNnByN0JKSnV5NTdKWXl0WGlpbFZnck1QWC1ILXBWMFhGSEQtNjVGX2ZCVjhFZW53ZmQwbU1aYk85MS1ZWndtNnhRV21SWXJEc0Vsem0?oc=5",
+      "source": "연합인포맥스",
+      "published": "11-30 09:52",
+      "published_iso": "2026-11-30T00:52:38+00:00",
+      "age": "7시간 전"
+    },
+    {
+      "ticker": "005380",
+      "name": "현대자동차",
+      "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdWWHNoa20yQ3BkOU9oMTFuUXhPcHlDZFRyd296ckxYemdkdkxEem5iTlhCeEp4aGxDaDd1c2Y2ck8wNFFUbzNyNC05OGpaWTB1UEdEcW5FZ29UWUFiQjdSU2tRWFc0MDhpbjV0dzhPOFR5V3d1Q1doTnhBTzB4NmlPOTlzVXJLVGNzWkFDdTNiZTIwUVZtQ3M3cGE1bzBzR2I2VEo2WEdwem9zTWZN?oc=5",
+      "source": "Hyundai Motor Group",
+      "published": "11-30 09:30",
+      "published_iso": "2026-11-30T00:30:00+00:00",
+      "age": "7시간 전"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "title": "Korea’s Million-Won Stocks Shrink From 14 to Four as SK Hynix and Samsung Electro-Mechanics Retreat - 알파경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ITUhWMVNIaElaTDdIOER0UnBnU0pZeHlSMEV6Tkk5Y1F4MHhzQmdidkVqOTdXb2VocTRVdWJONnd5UXdSalloOGVMbDB6SXpmS3ZWMGxpbEZFSlpYdWU5WVhnR29OdEZ1QkdXd1Rn?oc=5",
+      "source": "알파경제",
+      "published": "11-30 06:00",
+      "published_iso": "2026-11-29T21:00:00+00:00",
+      "age": "10시간 전"
+    },
     {
       "ticker": "CAT",
       "name": "Caterpillar Inc.",
@@ -9,7 +209,7 @@
       "source": "Simply Wall St",
       "published": "11-30 01:10",
       "published_iso": "2026-11-29T16:10:06+00:00",
-      "age": "7시간 전"
+      "age": "15시간 전"
     },
     {
       "ticker": "AVGO",
@@ -19,7 +219,17 @@
       "source": "Simply Wall St",
       "published": "11-29 17:07",
       "published_iso": "2026-11-29T08:07:52+00:00",
-      "age": "15시간 전"
+      "age": "23시간 전"
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co. Ltd. ADR",
+      "title": "인텔 vs. TSM: 어느 반도체 주식이 더 나은 투자처로 보일까? - TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd3d2STNIWU1McTFZNFdQdWx1QTlna1p0UF9YX1RPSUd0b0ZFWTRZR2pDNlIyeWVIZFhCUnFCZGdQODlyNF95dmM2ODlSSUQ4WlhSYmF1cTZTRUpBa2E4bl9WMFkxQWxxaUhvNVR2ekx0aHJSSkZwUFZTN051dmF2SDRWUVRUMnoxZGNRRmxXbWZBN1RuaVkyczhyeFFkVnRyRUpfQmdra3pOZm1WRmtRT3NpUnVHeFZU?oc=5",
+      "source": "TradingKey",
+      "published": "11-29 12:11",
+      "published_iso": "2026-11-29T03:11:20+00:00",
+      "age": "1일 전"
     },
     {
       "ticker": "GOOG",
@@ -39,6 +249,26 @@
       "source": "TIKR.com",
       "published": "11-28 21:28",
       "published_iso": "2026-11-28T12:28:28+00:00",
+      "age": "1일 전"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "title": "Prime Minister Han Sung-sook to Samsung Electronics·SK hynix: “Please hire more” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yQWlzdzNSb19BSTdqS2dkR2dzY2VxVGFZeVB4YnoxRzFjamE0Rk5aTUV4RE1GSFRudGxNY1NpUHhUTWdnNE9jNkRuTkFRYzZBVDFtMDdYb056MU9pWnc?oc=5",
+      "source": "경향신문",
+      "published": "11-28 20:20",
+      "published_iso": "2026-11-28T11:20:00+00:00",
+      "age": "1일 전"
+    },
+    {
+      "ticker": "379780",
+      "name": "RISE 미국S&P500",
+      "title": "26년 12월 이달의 ETF: 요즘 증시 너무 어렵다면? 알아서 분산투자 해주는 ETF가 있어요 📊 - 뉴닉",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yQ0VNZUctbW05aDkxZlJaNU9GYXRkTWNhMExFNGV0ZDlTNTVqbG16YzZmX3VyNWh5MkhtMmpVX1FZY1ZzYkxWanRzVl9uRzlqRkZOU3Fn?oc=5",
+      "source": "뉴닉",
+      "published": "11-28 20:02",
+      "published_iso": "2026-11-28T11:02:22+00:00",
       "age": "1일 전"
     },
     {
@@ -62,16 +292,6 @@
       "age": "1일 전"
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "title": "샌디스크 주가 $85.36: 16% 반등 후 SNDK 주간 전망 - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uRmVuLURlVktYaGFLVlhXdWpJbTdYZTRFTUxYaHV2MkFRN1dRYzBHSVMxMEtSYzItNnFrQUhVVVYwZjdpWUJjX0hyNzA3XzdDU1hWMXBWTlRKMmF0M0VOODVNMml4OXB4LVNqT21yb1NNWWJo?oc=5",
-      "source": "FinanceFeeds",
-      "published": "11-28 18:20",
-      "published_iso": "2026-11-28T09:20:42+00:00",
-      "age": "1일 전"
-    },
-    {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
       "title": "AMD(AMD) 주가는 250% 급등으로 인해 현금 흐름이 시험대에 오르면서 저평가되었을 가능성이 있다 - Simply Wall St",
@@ -79,7 +299,7 @@
       "source": "Simply Wall St",
       "published": "11-28 15:12",
       "published_iso": "2026-11-28T06:12:30+00:00",
-      "age": "1일 전"
+      "age": "2일 전"
     },
     {
       "ticker": "SNDK",
@@ -89,7 +309,7 @@
       "source": "Simply Wall St",
       "published": "11-28 15:12",
       "published_iso": "2026-11-28T06:12:30+00:00",
-      "age": "1일 전"
+      "age": "2일 전"
     },
     {
       "ticker": "0072R0",
@@ -99,7 +319,7 @@
       "source": "쿠키뉴스",
       "published": "11-28 14:04",
       "published_iso": "2026-11-28T05:04:23+00:00",
-      "age": "1일 전"
+      "age": "2일 전"
     },
     {
       "ticker": "AMD",
@@ -109,16 +329,6 @@
       "source": "note",
       "published": "11-28 08:31",
       "published_iso": "2026-11-27T23:31:25+00:00",
-      "age": "2일 전"
-    },
-    {
-      "ticker": "QQQM",
-      "name": "Invesco NASDAQ 100 ETF",
-      "title": "퀄컴에 다시 몰리는 월가 자금…ETF 하루 7,520만 달러 순매수 - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oREpMNW8tX1p5V2QtWEVKbGtJRE5hdENfaXVObFE1ZmVYYXpZRDhjbFJCRWhPRUJBOU1jV2FCZW5WTWlpWHVteHhZeTBJSTFHX0p6d0pJQkhWVHRDZ3c5TjJJWldUMU0?oc=5",
-      "source": "제민일보",
-      "published": "11-28 05:30",
-      "published_iso": "2026-11-27T20:30:56+00:00",
       "age": "2일 전"
     },
     {
@@ -182,14 +392,14 @@
       "age": "2일 전"
     },
     {
-      "ticker": "ZETA",
-      "name": "Zeta Global Holdings Corp. Class A",
-      "title": "제타 전위 모세관 셀 시장 2035년 전망: 복합 바이오의약품이 성장 견인 - 뉴스 및 통계 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWotcTl5VFZGVnVHelRwRF9WVm9rT3RsS0hETUFrQUNaN3Q0Z1hJdUY2RXJuOE1Md0JyX1pyWDB3M09wX0J5cTQzdDFTU296RE91NDBBeVVNbjI0VW0zdy1Fc04tM3loNDBrUXJKcHlHWm5vZFBJOFpUU2R3aEdHNUpBLWIzUFY3YXphTnd6NnhUeFc0Tk1zR19DbVZnb3M3TDBPakpQRHJkWWI4MTQxallOSHFDaWRtdG9LdVRB?oc=5",
-      "source": "IndexBox",
-      "published": "11-27 14:06",
-      "published_iso": "2026-11-27T05:06:05+00:00",
-      "age": "2일 전"
+      "ticker": "005930",
+      "name": "삼성전자",
+      "title": "Samsung Electronics 30 trillion ‘record-breaking’ dividend···Chairman Lee Jae-yong receives 448.8 billion won in a single quarter - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xbXJFemdHR256S1R2bGpIRE5fZGQ5OE5ORHhza2FLMUVBSWhUYTdEa1kzbUo2aUhEZTBMWFJ2Vmo1Z3MtaVMtUlRuMEtVS1VlNUlGc0JuN1p5ZXNWcGc?oc=5",
+      "source": "경향신문",
+      "published": "11-27 15:57",
+      "published_iso": "2026-11-27T06:57:00+00:00",
+      "age": "3일 전"
     },
     {
       "ticker": "COST",
@@ -199,7 +409,7 @@
       "source": "미주중앙일보",
       "published": "11-27 13:25",
       "published_iso": "2026-11-27T04:25:00+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
     },
     {
       "ticker": "458730",
@@ -209,7 +419,7 @@
       "source": "허프포스트코리아",
       "published": "11-27 12:17",
       "published_iso": "2026-11-27T03:17:50+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
     },
     {
       "ticker": "005380",
@@ -219,17 +429,17 @@
       "source": "Hyundai Motor Group",
       "published": "11-27 11:52",
       "published_iso": "2026-11-27T02:52:00+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
     },
     {
-      "ticker": "379780",
-      "name": "RISE 미국S&P500",
-      "title": "삼성자산운용, ETF 선두 입지 굳힌다…S&P500부터 AI 신성장, 대기자금까지 공략 - 오피니언뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aT2tqVnNOSWdNaEk4TW1vVy1URWM2WnpYTlZrVjlPWXdsQUppaFF5M2VhYk9OcGdMYnNjMUZQREkyTzZqY2JidmNIMUFWcklic282bWM3YktrVVA3ZzRGdG9zbG9IZUxfV0VIb19hNFBhdw?oc=5",
-      "source": "오피니언뉴스",
-      "published": "11-27 11:24",
-      "published_iso": "2026-11-27T02:24:43+00:00",
-      "age": "2일 전"
+      "ticker": "005930",
+      "name": "삼성전자",
+      "title": "Samsung Electronics, SK hynix mixed amid bargain hunting - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNa1BoRjJ4ZHRUbTRoNkEzY2RkYS1MNHhSSGNRR3R4WW5jdXZVMkE0RVdwN0ZGMWwwS1RSOTU0TTJ0aWF0RjdKQlZpb2Y3NFpjejZB?oc=5",
+      "source": "매일경제",
+      "published": "11-27 11:37",
+      "published_iso": "2026-11-27T02:37:16+00:00",
+      "age": "3일 전"
     },
     {
       "ticker": "379800",
@@ -239,7 +449,27 @@
       "source": "오피니언뉴스",
       "published": "11-27 11:24",
       "published_iso": "2026-11-27T02:24:43+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "title": "Why 'Performance-Based' Samsung Is Backing Its Loss-Making Foundry - 한국금융신문",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85UGFhOXhtb1lwTTZWVk1uajhucEpjVmdWVnVuNE9UZ19LUWMxODF0SjgxYXlGZkt4eW5vZkpqZjREN19Sakk3WVlJOVlvbXg5MEdqNmdXd3RxQU1aRFZtVnYwQUxZeWp1MXgwSW5XQlM4OG1MSkpCYkdUWnk?oc=5",
+      "source": "한국금융신문",
+      "published": "11-27 09:13",
+      "published_iso": "2026-11-27T00:13:42+00:00",
+      "age": "3일 전"
+    },
+    {
+      "ticker": "379810",
+      "name": "KODEX 미국나스닥100",
+      "title": "사흘 연속 사이드카에 개인 매수세 미국 대표지수 ETF로 쏠려 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6ZkRBUnVHNW1FODRhSmFtVHI0R25fcVZlMXlKa0JmN1E2YWxfZnY0WXJXUms0VUM0ZWV5OU5aSjdOaVBzTDdzUkpCT29CNV9LLXZSN2VmRzVBOTQwZUI3bjZNeEc?oc=5",
+      "source": "서울경제TV",
+      "published": "11-27 08:50",
+      "published_iso": "2026-11-26T23:50:48+00:00",
+      "age": "3일 전"
     },
     {
       "ticker": "AVGO",
@@ -259,26 +489,6 @@
       "source": "조선일보",
       "published": "11-27 00:34",
       "published_iso": "2026-11-26T15:34:43+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "title": "Musk Calls FCC’s Million-Satellite Approval “a Great Asset.” SpaceX Has Until 2033 to Fly the First One - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1JhVjhTejZRTll3ZU8tcl9HX3FQQlVvTnNXZUxLZnFwMnh0eWRrYlB3Z0Z0S09GWm82TnBQYXl3NUpFalZRVzNjRm9CdWtRRE5fV1pqV3RrS1dFdVZlNzJHYkpTeFhzTEN6a19qOVNlcWhkLUtsVWJCMVIwbU5VVzdfd0ZOUFdvdGZmMDBZM1dOc1E3V2lnUi1NNzVSVEZDRThpWjdENXFBZnEwUXYtdFBVdFdzUEJzTWJIMjRMRWR3ME5kUlhJ?oc=5",
-      "source": "TIKR.com",
-      "published": "11-27 00:22",
-      "published_iso": "2026-11-26T15:22:30+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "title": "[하이패스] 높아진 메모리 장벽, 대역폭의 병목을 넘는 HBM - SK hynix",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pNXpBSmFSOWloQnQ0V0p5ZkZOUnVVNkFnWEdtWUg2Q1BMZnpnXzU2SzhZYnZEU2tncXN0UXRZSlY3ZTA5X3U1cWViellFUQ?oc=5",
-      "source": "SK hynix",
-      "published": "11-26 18:32",
-      "published_iso": "2026-11-26T09:32:01+00:00",
       "age": "3일 전"
     },
     {
@@ -309,27 +519,17 @@
       "source": "이코노미톡뉴스",
       "published": "11-26 16:28",
       "published_iso": "2026-11-26T07:28:30+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "0072R0",
       "name": "TIGER KRX금현물",
       "title": "금 '사자'·구리 '팔자'… 똑같이 -20%인데 엇갈린 ETF - 머니투데이 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aNl96U3l4U21BUmVqajg3SHY2ZmZ5TlF5SGZiVDB6bzVtSVVCVUZVOGQ4cGlaVXhxa0xobzZ2LWVnaVViUDVnejVRRW5wcll5T0ZtZTZFaGJQdUxobUFFejc2c0dzVmk0MENzd3dR0gFuQVVfeXFMT1o2X3pTeXhTbUFSZWpqODdIdjZmZnlOUXlIZmJUMHpvNW1JVUJVRlU4ZDhwaVpVeHFrTGhvNnYtZWdpVWJQNWd6NVFFbnByWXlPRm1lNkVoYlB1TGhtQUV6NzZzR3NWaTQwQ3N3d1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tVlBYeHRSVjdzRUpReU9NRkNUeWNod1NfMWdITzh6ZFE3R3A3U0FldEdQV2FKSUVNZURjZmZmZXUzYVR5alQ4OWdyeTYzUS1hTFoxOHV2LXBMazRsX1dNNHRaMWswaEhq0gFuQVVfeXFMT1o2X3pTeXhTbUFSZWpqODdIdjZmZnlOUXlIZmJUMHpvNW1JVUJVRlU4ZDhwaVpVeHFrTGhvNnYtZWdpVWJQNWd6NVFFbnByWXlPRm1lNkVoYlB1TGhtQUV6NzZzR3NWaTQwQ3N3d1E?oc=5",
       "source": "머니투데이",
       "published": "11-26 16:22",
       "published_iso": "2026-11-26T07:22:50+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "489250",
-      "name": "KODEX 미국배당다우존스",
-      "title": "씽크풀 : 투신, 코스피 시장에서 하이브 116.44억원 순매수 - ThinkPool",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91dmxzYXhtZTVCQm1vS2lNVGVYdlNFQVZaWlN4OF9YXzdVSm5CTVRmWXlMeUQ4MTJNaFlUZkE2cFAxaTJyaGMwb0dJalFfa3l0alktUzlZN1V2eWxYUkRWUDdFWkVTXzA2?oc=5",
-      "source": "ThinkPool",
-      "published": "11-26 16:11",
-      "published_iso": "2026-11-26T07:11:00+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "SCHD",
@@ -339,17 +539,7 @@
       "source": "뉴스핌",
       "published": "11-26 16:03",
       "published_iso": "2026-11-26T07:03:00+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "QQQM",
-      "name": "Invesco NASDAQ 100 ETF",
-      "title": "자사 ETF 80% 담아 또 ETF…TIGER ‘美3개지수액티브’, 몸집 불리기 논란 - www.dt.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XUFl5X0pWSzU1V0dlVXRuTzNkcng3c3RFWXcyYTZqTTlKVlRoSUtjWHdfMHBNbzdJeWlNM3gweDJ1aEdYcFg4eEFKTmF1Zw?oc=5",
-      "source": "www.dt.co.kr",
-      "published": "11-26 15:30",
-      "published_iso": "2026-11-26T06:30:45+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "379800",
@@ -359,7 +549,7 @@
       "source": "스마트투데이",
       "published": "11-26 15:17",
       "published_iso": "2026-11-26T06:17:56+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "379810",
@@ -369,7 +559,7 @@
       "source": "스마트투데이",
       "published": "11-26 15:17",
       "published_iso": "2026-11-26T06:17:56+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "489250",
@@ -379,7 +569,7 @@
       "source": "스마트투데이",
       "published": "11-26 15:17",
       "published_iso": "2026-11-26T06:17:56+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "379800",
@@ -389,7 +579,7 @@
       "source": "연합뉴스",
       "published": "11-26 15:16",
       "published_iso": "2026-11-26T06:16:08+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "379810",
@@ -399,7 +589,7 @@
       "source": "연합뉴스",
       "published": "11-26 15:16",
       "published_iso": "2026-11-26T06:16:08+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "INTC",
@@ -409,17 +599,17 @@
       "source": "CoinGlass",
       "published": "11-26 10:57",
       "published_iso": "2026-11-26T01:57:00+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc. Class C",
-      "title": "TeraWulf’s $19 Billion Anthropic Deal: “That Debt Is Guaranteed by Google.” That’s a Big Risk for Alphabet - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNkJhYUZlZUFuSDRFNGFpTUxwSF91VmNzaVBmcUxqRUxhanlQd1VqNXgtWXhTNE1NUWk3bWV6eHNoMG9LSGNVNmtUbHU5bXRtcTh5LXJBS1dfVVJrelN6NHRqNEFBV0RKSk9GQ2tNWi1ZNkx4SDJBOXFlNEJjdUs0ZURiTTl5aVZ2ajJIazVxZGVCNThqM1RKcHBJSmRXcHRmOWhXckJxZXYxdFVRbUxQSVpXM0NJRjNlb0JMdFNqeGtJOFh3T0Fv?oc=5",
-      "source": "TIKR.com",
-      "published": "11-26 10:52",
-      "published_iso": "2026-11-26T01:52:52+00:00",
-      "age": "3일 전"
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "title": "샌디스크, 수요일 주가 5.5% 하락한 이유는? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcU9tc1hBVFJmWWpwVFMtNl9oV1lMTFRnVzdxR245R1VhY1RPWFFPTzFqZURLWC1CYVVRZkFCQUI4akRXMDhZQ3hENE9FbWoyWWJlcV9jNnJ2dzdHR1lzQXhIM1JwNVNadzI5LVJVbk1iM1pLb09NSjBsQV9zemdCZEk4eTVCSHRwMFNQNmhJZHdxTjNwT2thMUgzWEhob3JpN1BKdnlWb0p4V1ZjUW9qUjR6aEIwWkU2RWxaaXF3M0pKaHdoSWk0dnlUbXBlWm1KaHk4R1o0cnFrRXJkR2daVHBYN0dfSGU0UjFpV0gwbTFmcFp5T3dzaXRSU1RDSTVFeXU2dHZNOGZHcUN0b1pSWTN0WQ?oc=5",
+      "source": "Benzinga",
+      "published": "11-26 09:46",
+      "published_iso": "2026-11-26T00:46:19+00:00",
+      "age": "4일 전"
     },
     {
       "ticker": "005380",
@@ -459,6 +649,16 @@
       "source": "TradingKey",
       "published": "11-26 01:17",
       "published_iso": "2026-11-25T16:17:58+00:00",
+      "age": "4일 전"
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc. Class C",
+      "title": "TeraWulf’s $19 Billion Anthropic Deal: “That Debt Is Guaranteed by Google.” That’s a Big Risk for Alphabet - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdC1pZGx5dlVTTGRfVDVjVWRYREZxR1NwN0tHZ1pDVnF5RWVSWmQ1bXNycC03M2lrUHVXbFZxc28zVkZiSUJneDBvWEg3Mm05OERiZGl0cEtxaXh6QmwzeThzcVY3Z210Ql92elBRWTcxR1NlQ3RpN0RvQkQxV3hxend4bU5QQk94VzVfTER4ZHBraHR3VmpxSlZ4Tm5fRWhnaVlxTXZLSWJweV96VFNnODItVnJYRVV6QmQ1ZUc4UlpKR3pYMDVjaQ?oc=5",
+      "source": "TIKR.com",
+      "published": "11-26 00:44",
+      "published_iso": "2026-11-25T15:44:34+00:00",
       "age": "4일 전"
     },
     {
@@ -512,6 +712,16 @@
       "age": "4일 전"
     },
     {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "title": "Samsung Electronics 주가 오늘 | SMSN 실시간 차트 및 뉴스 - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2RDJFdGNqRkl3dE1VSFN2aFMwNlRhVGlXV01SenY5SlByclhKazVfNVl2UjhoSzNFOXppSEtONHoyRENMeXdMWEhSV0FOSHduazFxVmh4RGlhQ2cyVFhXakNmLTI?oc=5",
+      "source": "Traders Union",
+      "published": "11-25 17:00",
+      "published_iso": "2026-11-25T08:00:00+00:00",
+      "age": "4일 전"
+    },
+    {
       "ticker": "000660",
       "name": "SK하이닉스",
       "title": "SK하이닉스 미국 상장(SKHY) 주가 전망 2026: 목표주가 $253.07, 본주 대비 프리미엄의 의미 - Mitrade",
@@ -542,16 +752,6 @@
       "age": "4일 전"
     },
     {
-      "ticker": "005380",
-      "name": "현대자동차",
-      "title": "현대모비스, 글로벌 완성차 대상 대규모 해외수주 ‘봇물’ 터졌다! | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSS1zUktueGZrMTIzdWpQbGVfd2ZrdVM0MWJBVjFOTTdZVnNaWGc5c25GTnZDVUNZNnRxaEhEUS1aclB6NXRaWU40SWgtQjRQdFR1RlRiX3V5V3JkSXlZXy1YMGR5blF0aVFTdUl3Vl84NV92TklXMUFrdzlXSDFWOC1SaFBpTTBjQllKclNCVkJaY0w3QkJJZkJn?oc=5",
-      "source": "Hyundai Motor Group",
-      "published": "11-25 11:26",
-      "published_iso": "2026-11-25T02:26:00+00:00",
-      "age": "4일 전"
-    },
-    {
       "ticker": "368590",
       "name": "RISE 미국나스닥100",
       "title": "KB자산운용, 'RISE TDF2050액티브' 순자산 4배 증가…3235억원 기록 - 매일일보",
@@ -559,7 +759,7 @@
       "source": "매일일보",
       "published": "11-25 10:10",
       "published_iso": "2026-11-25T01:10:41+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "TSLA",
@@ -569,7 +769,7 @@
       "source": "코인리더스",
       "published": "11-25 10:10",
       "published_iso": "2026-11-25T01:10:00+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "379780",
@@ -579,7 +779,7 @@
       "source": "글로벌이코노믹",
       "published": "11-25 10:00",
       "published_iso": "2026-11-25T01:00:19+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "368590",
@@ -589,7 +789,7 @@
       "source": "글로벌이코노믹",
       "published": "11-25 10:00",
       "published_iso": "2026-11-25T01:00:19+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "005380",
@@ -609,26 +809,6 @@
       "source": "조선일보",
       "published": "11-25 06:06",
       "published_iso": "2026-11-24T21:06:00+00:00",
-      "age": "5일 전"
-    },
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "title": "SK hynix Executive’s Share Purchase Gains KRW 121 Million After Nvidia Rally - 알파경제",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrNW82S2xuWVBGUWJ5R1hncnlVOERCVmhDdmd0RkpHVHpKVTFLemgxcEh1MHdtVHFuTFMxOTFFLVZkV2Fwczd0MGkxRGtEa043N1Rhc2d1SHZ6Ym9tbGg5M0sxSl8tSHZxbzVfQlVR?oc=5",
-      "source": "알파경제",
-      "published": "11-25 06:00",
-      "published_iso": "2026-11-24T21:00:00+00:00",
-      "age": "5일 전"
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation",
-      "title": "TJX Companies Inc (TJX) 주식 움직였습니다 상승 3.81%에 11월24일: 전체 분석 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHVoVHF5U1RhMFVaX19mUWNOd2lQNUxHMXRfM2tqYTRpY3FwcFdXT3BlbUlhOGdRYk9LN3otbC1fdnNieThFbUFaaUZUNFZEUy15WC0xWUcwallmY0MyX0F4ZHBySEk3cHVIcXlRNjJXaU5HV1pZbmN2RkNETEYyOEZxbWVzVDVySUN4NGlR?oc=5",
-      "source": "TradingKey",
-      "published": "11-25 04:17",
-      "published_iso": "2026-11-24T19:17:38+00:00",
       "age": "5일 전"
     },
     {
@@ -652,13 +832,13 @@
       "age": "5일 전"
     },
     {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co. Ltd. ADR",
-      "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSM) 주식 시작했습니다 하락 3.19%에 11월24일: 변동을 뒷받침하는 사실 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDF4NkJwOGRTM2h5NWpodlp2YThVSkdwYUdsSldCeThHeHctdmNnOTVjUnpPQ0JSRThYbDVZZGZsMnUzNWttMTY5RkFINzU1RlVOQmxnSUFKZEs4aW9GN0hybGdINXVVR0hBakl4TUFIbjA4bTJqYy1Wdm1NbUlrWEZmaERid1U4MjZmeF93?oc=5",
-      "source": "TradingKey",
-      "published": "11-24 23:49",
-      "published_iso": "2026-11-24T14:49:13+00:00",
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "title": "Evercore ISI Group, SanDisk 투자의견 ‘시장수익률 상회’ 유지…목표주가 200달러→175달러 하향 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YdGtvVTlnWFQ0OVQ3WU1OOHVJamhrQlg1d09LeURKQTF3WTZmcDJaQWc2X2NUS19KM0VNV19kZzVaTTBtZXlpd1Vxb3lMeUNYQXhFNGhBSXVBTHdVbHVicXg3THpsejFOekpiNA?oc=5",
+      "source": "TradingView",
+      "published": "11-24 22:58",
+      "published_iso": "2026-11-24T13:58:17+00:00",
       "age": "5일 전"
     },
     {
@@ -672,13 +852,23 @@
       "age": "5일 전"
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "title": "샌디스크 주가 $73.61: SNDK 추수감사절 14% 급락 후 절반 회복 - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLYjZBR0NaU09mUFAtMzdBNmVmRFF5UzAwMW9haWgxX1ZUQ0p3R2hObDZ1NTBwcnpfZ0xxNnk5aUlwbjYxZDVZTHVBNnlHbWNLbGZHSDdvUm9NOUcwYjNFRDBEbWJ3VUdBQ1NaczZ2WQ?oc=5",
-      "source": "FinanceFeeds",
-      "published": "11-24 17:00",
-      "published_iso": "2026-11-24T08:00:19+00:00",
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "title": "[We Do Together] 협력사의 도전이 SK하이닉스의 경쟁력으로… 기술혁신기업과 R&D 도전보상제 이야기 - SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Zy1hN3YxNERPQl9xRkJHWTlyZDlrVXQ0SUpDenhfX2tQdk9jNklxcUJXcVRER3dtWEZWMW1Lb1BTZ3dNS3JObGtNYk8yeGdqMjVvT1pfdGI0UHZG?oc=5",
+      "source": "SK hynix",
+      "published": "11-24 17:52",
+      "published_iso": "2026-11-24T08:52:57+00:00",
+      "age": "5일 전"
+    },
+    {
+      "ticker": "487230",
+      "name": "KODEX 미국AI전력핵심인프라",
+      "title": "[운용 NOW] 삼성자산운용·미래에셋운용·한화자산운용 - 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xMzJ0aXAyMVdnZElvUlBWWVlSUHd6RFR4TW5mdHF6TUR0c0UxQ21iOXlpTzd5LTBlNkdwWWJfeG41cE9WZzhKenRaVjloOFRybUJSaTF2ZEQ0RElTZk5KTWRHSTEyeHQ3SkhBb19qSnI?oc=5",
+      "source": "위키리크스한국",
+      "published": "11-24 17:47",
+      "published_iso": "2026-11-24T08:47:37+00:00",
       "age": "5일 전"
     },
     {
@@ -689,7 +879,7 @@
       "source": "금융소비자뉴스",
       "published": "11-24 15:39",
       "published_iso": "2026-11-24T06:39:00+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "TSLA",
@@ -699,7 +889,17 @@
       "source": "Investing.com 한국어",
       "published": "11-24 14:53",
       "published_iso": "2026-11-24T05:53:00+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
+    },
+    {
+      "ticker": "0072R0",
+      "name": "TIGER KRX금현물",
+      "title": "[자산운용 레이더] 미래에셋자산운용, 삼성자산운용, 한국투자신탁운용 - 비즈월드",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mRDZrSkFCMHIxcGZsSl94NVYxWEoySHh5MDlHQ1lvdFlUNF9IdVVpZUVqUWtsWnpKdEcxYzNScUZ3MkRqeXZWdWswM1JxdDhqUWNrek8tMXFUUDFab1ZTaElRZ3JuQms2ZkZJ?oc=5",
+      "source": "비즈월드",
+      "published": "11-24 14:52",
+      "published_iso": "2026-11-24T05:52:00+00:00",
+      "age": "6일 전"
     },
     {
       "ticker": "487230",
@@ -709,17 +909,7 @@
       "source": "매일일보",
       "published": "11-24 14:14",
       "published_iso": "2026-11-24T05:14:09+00:00",
-      "age": "5일 전"
-    },
-    {
-      "ticker": "458730",
-      "name": "TIGER 미국배당다우존스",
-      "title": "“만원으로 美 대표지수 3종에 투자”…미래에셋, ‘4·4·2 ETF’ 내놓는다 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01bk53M0N5aVVWMVdyeERhal92V1VuOUk2OG9VaHhKekRXTlBiRmxhWnRZZkJqRm8tM3Q0V1NDenp1amdlWGd0dVZSSlR3bUZmNmc?oc=5",
-      "source": "매일경제 마켓",
-      "published": "11-24 14:13",
-      "published_iso": "2026-11-24T05:13:26+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "379810",
@@ -729,7 +919,7 @@
       "source": "오늘경제",
       "published": "11-24 14:01",
       "published_iso": "2026-11-24T05:01:02+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "458730",
@@ -739,7 +929,7 @@
       "source": "더스쿠프",
       "published": "11-24 11:59",
       "published_iso": "2026-11-24T02:59:49+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "487230",
@@ -749,27 +939,7 @@
       "source": "매일경제 마켓",
       "published": "11-24 10:04",
       "published_iso": "2026-11-24T01:04:24+00:00",
-      "age": "5일 전"
-    },
-    {
-      "ticker": "QQQM",
-      "name": "Invesco NASDAQ 100 ETF",
-      "title": "[미르의 머니무브]헤지펀드는 AI주 줄이는데 ETF엔 돈 들어온다…월가 자금의 엇갈린 선택 - 미디어펜",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZNzI5anNwSnlMQUtKNGFjaWt0ZVd5TE5hZUM1LTltSkNjUXFRUENjTTl2dFI1TTZaQXRibWpXakhVbW9EeTZ5NE8wa2hUSVpjTkpMSg?oc=5",
-      "source": "미디어펜",
-      "published": "11-24 09:05",
-      "published_iso": "2026-11-24T00:05:56+00:00",
-      "age": "5일 전"
-    },
-    {
-      "ticker": "458730",
-      "name": "TIGER 미국배당다우존스",
-      "title": "\"이름 바꿨는데 수수료가 쑥\"…금감원, ETF 문제제기에 황당 결론 - KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wbTJTa053TXpRcW5zVnZtZks0bVNSWm4xMDNKZFpCc204T3RHV1hrQ3dkSTJMd2FQZ09mYVE3RS1nT1NqNU91eUlqQVExdkQ5TjBTckNrVjRjeklFMDh5eEpENm9MOTdndkRMT0xvMW1YUQ?oc=5",
-      "source": "KB Think",
-      "published": "11-24 09:03",
-      "published_iso": "2026-11-24T00:03:21+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "AVGO",
@@ -809,96 +979,6 @@
       "source": "TradingKey",
       "published": "11-23 23:49",
       "published_iso": "2026-11-23T14:49:19+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "379810",
-      "name": "KODEX 미국나스닥100",
-      "title": "[EZ 해부] ETF 396조 시대, KODEX 1위 수성...상위 10개 상품에 41.8조 유입 - 이지경제",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EbmdKOTU4aEFIOFk1cHBrd1hMYUVYbnJQWlFrUXpNRTZxNlFSOFREak95alhkeEY5enJTdmlnMDdsTTM2eU1DYlVRVTEwSkxKcUxXdDRVOGZXU3FWY3c5S19oRHBtTW5BeE5memFn?oc=5",
-      "source": "이지경제",
-      "published": "11-23 16:43",
-      "published_iso": "2026-11-23T07:43:22+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "title": "Analyst who twice called SK hynix plunges warns again: “It will fall further” - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSGs0bHZDSGZ4SVB6R1otMVlsRFlBQ0ZBemtRcGVMR2NjYWRmRTNPcVRiZUl5NlhCUTkxd1g5RzI5aWRoOTVmTW1uOEo4VkYxXzROV0Q0ZUhuVkRwVXc?oc=5",
-      "source": "경향신문",
-      "published": "11-23 16:41",
-      "published_iso": "2026-11-23T07:41:00+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "487230",
-      "name": "KODEX 미국AI전력핵심인프라",
-      "title": "급등할 줄 알았는데 조정…앤트로픽 담은 ETF에 눈길 - 마켓인",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44QmhrejNGdVlid01wZ3I2amNpS3ZJdFF3OFRLNUNJVUhHRWYyaEo4VDJUb3htcHp5Z0ZPNDNjQk5tS2JWUlFkNWdWNVVGMW1FT0lDN203OUpfLVhaMmhfY2swa0EzaE9VZVdQODViZU5aQQ?oc=5",
-      "source": "마켓인",
-      "published": "11-23 16:28",
-      "published_iso": "2026-11-23T07:28:03+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "489250",
-      "name": "KODEX 미국배당다우존스",
-      "title": "급락장 피난처 찾는 돈…파킹·방어형 ETF 주목 - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBScTE2cHdXOEw5SkpVS3I4ODlSMV85Qkt2UDhmSjBqLUpLaGF0UEpVUXdZbzFhd2dta3JkbUZhamlpbVMwWU5jdWhyS2tmSWZacGdhVQ?oc=5",
-      "source": "이투데이",
-      "published": "11-23 15:25",
-      "published_iso": "2026-11-23T06:25:00+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "QQQM",
-      "name": "Invesco NASDAQ 100 ETF",
-      "title": "반도체 레버리지·엔비디아 '줍줍'하다 '멘붕'…인버스는 너무 일찍 팔아 '후회'[서학픽] - 머니투데이 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uLVZNSFc3dGxpa2dQRFVXbFB4MDJ1QzREUkVscGc5Sktsd09kRXNjckYtdW55a01MSWs4RldhNENDb0JORm5KR1BrRmlPMFZod1JHRkhySlJMMkk4MlBpZWtlemlpRWx10gFuQVVfeXFMUDRhQVd1MFJfS253RGxxb3JkckJVYjZCN01kN0ZvYkJIWmpyY2tSNVpNME1OMXVWSzBIXzRCWGxOSlc4ZFZ4YzNLM3RfbDFKbjYyTnhHWlVVNFEydHJQMWV5M1AyZkZwUU52Zm82Nmc?oc=5",
-      "source": "머니투데이",
-      "published": "11-23 12:15",
-      "published_iso": "2026-11-23T03:15:28+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "0072R0",
-      "name": "TIGER KRX금현물",
-      "title": "한 돈 100만원 넘게 주고 샀는데…금값 폭락에 개미 ‘저가 매수’ 중 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrV08wMXdMdGFsdzNnM0oxSlpfWnUyblVSWTRMN19UOTlYaGNXY093NFVTeEd0cW5pcU5VQ0JaUEdrVzJOcEhrdXBTZXUyU2NKQ2c?oc=5",
-      "source": "매일경제 마켓",
-      "published": "11-23 11:10",
-      "published_iso": "2026-11-23T02:10:07+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "379780",
-      "name": "RISE 미국S&P500",
-      "title": "KB자산운용, 은퇴 시점별 연금 전략 담은 투자 가이드북 발간 - 라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmWXZOdFRodW9XY1VQeERQcXFONXRWOFhMb2RzcjNERHU3c0h6WVVfSDZySGtwNTRRejN1VWUxczBPWTJ1SkRkdVc3YjFPOGJMVVp6MFE1TkxKRmd5dEEzQS1Hc254eEFYUGI4?oc=5",
-      "source": "라이센스뉴스",
-      "published": "11-23 10:07",
-      "published_iso": "2026-11-23T01:07:57+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "368590",
-      "name": "RISE 미국나스닥100",
-      "title": "KB자산운용, 은퇴 시점별 연금 전략 담은 투자 가이드북 발간 - 라이센스뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmWXZOdFRodW9XY1VQeERQcXFONXRWOFhMb2RzcjNERHU3c0h6WVVfSDZySGtwNTRRejN1VWUxczBPWTJ1SkRkdVc3YjFPOGJMVVp6MFE1TkxKRmd5dEEzQS1Hc254eEFYUGI4?oc=5",
-      "source": "라이센스뉴스",
-      "published": "11-23 10:07",
-      "published_iso": "2026-11-23T01:07:57+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "379780",
-      "name": "RISE 미국S&P500",
-      "title": "주가 급락에도 퇴직연금 계좌 반도체 ETF 순매수 이어져 - 서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53VEhFWUpveDJzbDhDWFZzMFJva1c2Zmk1OV96bzFucDBJajg4WGR3cVdpTEZWb09vdDYxM2Y1TTctaFdiQzNXUUN0RkJzTVY4aVhlMGozMTI4a2lqY3VrM1RGYzg?oc=5",
-      "source": "서울경제TV",
-      "published": "11-23 09:18",
-      "published_iso": "2026-11-23T00:18:58+00:00",
       "age": "6일 전"
     }
   ]
