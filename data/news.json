@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04 16:49 KST",
+  "updated_at": "2026-12-05 01:54 KST",
   "items": [
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "title": "Rothschild Redburn, 공급 과잉 우려에 GE Vernova 투자의견 중립으로 하향 - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMUdSUDRPT3RESFYwZmU4MlNURHpPY04xWnBHUDdWTkMtSHYwaWs5N0VWcHFra1ZYT3YwdVdlbUlQX1NZNnExNTBMOFc0QnBNYmZzMDVScmdBckR0WTlFMmFSdFUzeVpEaFp1UW9jQUpaUlBG?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "12-04 17:41",
+      "published_iso": "2026-12-04T08:41:00+00:00",
+      "age": "8시간 전"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "title": "엔비디아(NVDA) 주가 전망: CEO 리스크와 사상 최대 실적이 맞붙은 국면 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEpBRExFbHJicmhHMjdfMGlaVmNpU0gwVThIYkFjZFhIMFYxd29VQzBLQlNyYjhyWVJkNWh1MVZxai0tR3pRcDZleVVQSlpiSGF0TEFzaURJaS1nQ3lyVWlVdHBuN1VMc0xLVnpPYTlGcnMyaHdDd0I3aTNzSWh0YjhBOW9iQQ?oc=5",
+      "source": "Mitrade",
+      "published": "12-04 17:38",
+      "published_iso": "2026-12-04T08:38:41+00:00",
+      "age": "8시간 전"
+    },
     {
       "ticker": "JEPI",
       "name": "JPMorgan Equity Premium Income ETF",
@@ -9,7 +29,7 @@
       "source": "뉴스핌",
       "published": "12-04 15:58",
       "published_iso": "2026-12-04T06:58:00+00:00",
-      "age": "51분 전"
+      "age": "9시간 전"
     },
     {
       "ticker": "487230",
@@ -19,7 +39,7 @@
       "source": "중소기업신문",
       "published": "12-04 13:51",
       "published_iso": "2026-12-04T04:51:29+00:00",
-      "age": "2시간 전"
+      "age": "12시간 전"
     },
     {
       "ticker": "0072R0",
@@ -29,17 +49,7 @@
       "source": "한국경제",
       "published": "12-04 13:23",
       "published_iso": "2026-12-04T04:23:31+00:00",
-      "age": "3시간 전"
-    },
-    {
-      "ticker": "487230",
-      "name": "KODEX 미국AI전력핵심인프라",
-      "title": "美 에너지 인프라 법안 통과에 전력주 강세…'KODEX AI전력핵심설비' 1주일 새 48% 상승 - 열린뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NVDV2VWhHcHZpaGEwMnpWb3FLaVh0Q1dMc0g1LS1Mbm02MS1UQU80azRYZVNBTXRpWC1YS2ZHRlFwQ1FfNm1VT0ZOejNiSF9WZG5pRzdWLTY4bFRtWHY4dUJJVnFZdw?oc=5",
-      "source": "열린뉴스통신",
-      "published": "12-04 12:48",
-      "published_iso": "2026-12-04T03:48:26+00:00",
-      "age": "4시간 전"
+      "age": "12시간 전"
     },
     {
       "ticker": "487230",
@@ -49,7 +59,7 @@
       "source": "한국금융경제신문",
       "published": "12-04 12:24",
       "published_iso": "2026-12-04T03:24:39+00:00",
-      "age": "4시간 전"
+      "age": "13시간 전"
     },
     {
       "ticker": "368590",
@@ -59,7 +69,7 @@
       "source": "이코노미톡뉴스",
       "published": "12-04 11:50",
       "published_iso": "2026-12-04T02:50:17+00:00",
-      "age": "4시간 전"
+      "age": "14시간 전"
     },
     {
       "ticker": "005930",
@@ -69,7 +79,17 @@
       "source": "매일경제",
       "published": "12-04 11:27",
       "published_iso": "2026-12-04T02:27:34+00:00",
-      "age": "5시간 전"
+      "age": "14시간 전"
+    },
+    {
+      "ticker": "487230",
+      "name": "KODEX 미국AI전력핵심인프라",
+      "title": "삼성자산운용, KODEX AI전력핵심설비ETF 주간 수익률 48% '1위' - 초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FRXRTUGpOU3Z5Slk3dFJHaUhZRGhxQnU2QnphRzdmX0dJT294THZ4V0FxU1h0bVRNcUFiUGNVM3lxMEZPZG1vRGlDOFc2WXUtUDNjSzhHbjhaNTRHY2RjajBqZlduMzdpa3gzcU96MUHSAXNBVV95cUxQcy1jUll2YklJNm5QV0tXQW1HUWZQRHpoYWRYS1VWWFdoeEVyNURlQ0JYSXBSeU1UTmhxb0tuQUZUcDJ2WmFNd0JDc0FvclAyWnhLYUkzMVNkWkt2NUV1VmhaS29xSzBuS0E2U3R6NkhrY1o0?oc=5",
+      "source": "초이스경제",
+      "published": "12-04 10:15",
+      "published_iso": "2026-12-04T01:15:27+00:00",
+      "age": "15시간 전"
     },
     {
       "ticker": "TSLA",
@@ -79,7 +99,17 @@
       "source": "연합인포맥스",
       "published": "12-04 06:47",
       "published_iso": "2026-12-03T21:47:46+00:00",
-      "age": "10시간 전"
+      "age": "19시간 전"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "title": "Foreign Investors Buy KRW 4.9 Trillion in Samsung, SK hynix as Retail Investors Sell - 알파경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZzF5OUdpV1Z2YVRoZm5mTmZZYzlrQk93ZmFEN1IxRExMb1g1cFpodVFoZFRxZ0pXM3lkRXFmUEkyYVU0Ny1HV2RYelQzZjZPTkdyMDdHcmkxcXZucnV5YWFIa3EwM2k0SFVCeTFR?oc=5",
+      "source": "알파경제",
+      "published": "12-04 06:00",
+      "published_iso": "2026-12-03T21:00:00+00:00",
+      "age": "19시간 전"
     },
     {
       "ticker": "GOOG",
@@ -89,27 +119,17 @@
       "source": "Traders Union",
       "published": "12-04 03:43",
       "published_iso": "2026-12-03T18:43:51+00:00",
-      "age": "13시간 전"
-    },
-    {
-      "ticker": "ZETA",
-      "name": "Zeta Global Holdings Corp. Class A",
-      "title": "Canaccord Genuity, Zeta Global Holdings 투자의견 ‘매수’ 유지…목표주가 38달러→45달러 상향 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSzNNMnVRUXBpUDREaGNvX1JZdWJIRUc0WlFHbXZ0bDRzWTRUMzFaazloc2VZbDdXS2JQNlo1WlBVMUllRXJ2WVpxLVhTLVdickM1SjRMdDg0dHhUckxabUtfRm9WbFRGdldPdg?oc=5",
-      "source": "TradingView",
-      "published": "12-04 03:02",
-      "published_iso": "2026-12-03T18:02:10+00:00",
-      "age": "13시간 전"
+      "age": "22시간 전"
     },
     {
       "ticker": "ZETA",
       "name": "Zeta Global Holdings Corp. Class A",
       "title": "Craig-Hallum, Zeta Global Holdings 투자의견 ‘매수’ 유지…목표주가 38달러→44달러 상향 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yRlRabEJiMkpFZTd0R1BXakNTNUZQYmZRcjRPcE1iYU1YWURqd1ZqcTE2S0otLVBQUmlZcWhhYnhpb3ZqSzcwWnRUaWxmZmhSU3czbG5CRVNrUk9FMVJsNFBXRl8zVjhoUDVPZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03VFdTVnljbmE5MVZiR1p2bUxvRTl2REM1VWFGc2tzblhqRFRUY3lXWC1vUEhESVBoc01IS29ueGRvQVgzUllnMFNiemE1YU5fcWNzQzhkQklRc3hIdlNIRjZjaUdDR2RpQjk4aQ?oc=5",
       "source": "TradingView",
       "published": "12-04 02:46",
       "published_iso": "2026-12-03T17:46:27+00:00",
-      "age": "14시간 전"
+      "age": "23시간 전"
     },
     {
       "ticker": "GEV",
@@ -119,7 +139,7 @@
       "source": "Investing.com 한국어",
       "published": "12-04 00:15",
       "published_iso": "2026-12-03T15:15:00+00:00",
-      "age": "16시간 전"
+      "age": "1일 전"
     },
     {
       "ticker": "0072R0",
@@ -129,7 +149,7 @@
       "source": "더브리프뉴스",
       "published": "12-03 21:21",
       "published_iso": "2026-12-03T12:21:07+00:00",
-      "age": "19시간 전"
+      "age": "1일 전"
     },
     {
       "ticker": "SNDK",
@@ -139,7 +159,17 @@
       "source": "코인리더스",
       "published": "12-03 21:00",
       "published_iso": "2026-12-03T12:00:00+00:00",
-      "age": "19시간 전"
+      "age": "1일 전"
+    },
+    {
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp. Class A",
+      "title": "Needham, Tealium 인수 발표 후 Zeta Global 매수 의견 유지 By Investing.com - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93VHNneTR0dHVYeXRUek9aZ0J2RmVFV3ZGWnRzUFZUblducEhSdjlxRXA5MjY5NG9vQXFUNUJiVTRCNmRNeFI3TFpLOHZWc0gzMk9MTlRYS2tPTUZ2S1BYTl9Ha2ZpSFlyVmtHX01Idkp4LTJj?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "12-03 20:34",
+      "published_iso": "2026-12-03T11:34:00+00:00",
+      "age": "1일 전"
     },
     {
       "ticker": "379810",
@@ -149,7 +179,7 @@
       "source": "매일경제",
       "published": "12-03 16:55",
       "published_iso": "2026-12-03T07:55:50+00:00",
-      "age": "23시간 전"
+      "age": "1일 전"
     },
     {
       "ticker": "SCHD",
@@ -189,6 +219,16 @@
       "source": "SK hynix",
       "published": "12-03 13:20",
       "published_iso": "2026-12-03T04:20:44+00:00",
+      "age": "1일 전"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "title": "Samsung Electronics to host ‘The First Look’ ahead of CES and unveil new products including AI TVs - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qRllRQUw4ZU1zdFpWN0pJajdXbUxGUVUyS2xFRl9ZcEJoR0tBZ3F4SzdCbEt3UUVJNl80VjBMWXBuMUp1VEszamZzaHBTV1cyS1FiVko2c0FCbkJnZWc?oc=5",
+      "source": "경향신문",
+      "published": "12-03 13:10",
+      "published_iso": "2026-12-03T04:10:00+00:00",
       "age": "1일 전"
     },
     {
@@ -282,6 +322,16 @@
       "age": "1일 전"
     },
     {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "title": "인텔, 테슬라 Terafab 지연에 AI 칩 위탁생산 기회 확대 가능성 - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMEU1Vko1MGl6UHp6Q1pITGVqSWZab21Jb2M2eUk3MVVQdXZ3MHlJZXJDR21BTFRrb2FEaXd3eVIteGVyYWN2UGpZeHJjNUxpV01HSXNMaUpYWWtJbkswbmxUa2lkeTVKbTQxd2JqMjk?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "12-02 23:24",
+      "published_iso": "2026-12-02T14:24:00+00:00",
+      "age": "2일 전"
+    },
+    {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
       "title": "[월가 영수증] 브로드컴(AVGO) 목표가 530→475달러…미즈호 '매수' 유지 - 코인리더스",
@@ -289,37 +339,7 @@
       "source": "코인리더스",
       "published": "12-02 21:04",
       "published_iso": "2026-12-02T12:04:20+00:00",
-      "age": "1일 전"
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel Corporation",
-      "title": "인텔($INTC), 하루 5.64% 상승…목표가 집계는 '보유' - 토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvczVhcGFyTWpJUEswVkJEa0R6Z0ZDRVR2eXowVjFmNXRkMUdrVGRiWkRMaHFjdjV1RkJHWXliN1I4czJjUWhWWGJ0R0pTTzM2U1pIQ2xR0gFbQVVfeXFMTnR0NU5Iem1HTHd4eXBCVVlqS2p6aFk5cHp6WndiYV9heFVIOGwwRU00SElxdTJ0VGM0MVdNdzg5aTE1cFBJbUt0RWhRVkp5Rm50X0lDaFZaVkFYaw?oc=5",
-      "source": "토큰포스트",
-      "published": "12-02 18:25",
-      "published_iso": "2026-12-02T09:25:35+00:00",
-      "age": "1일 전"
-    },
-    {
-      "ticker": "005930",
-      "name": "삼성전자",
-      "title": "Samsung Electronics and SK hynix regain ‘200,000·1,300,000’ intraday···Are foreign investors back? - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsU0dvN051ZDlIcG9Kc05PN29EX1FrRndnc1NfN0JZdHNrSGNEbWtNZG5NOWxHSTFCSTNGbERSY2RoMnpvRmN4WE1wcU5Mb211NDJSdElvU1pBQVVSa0E?oc=5",
-      "source": "경향신문",
-      "published": "12-02 17:19",
-      "published_iso": "2026-12-02T08:19:00+00:00",
-      "age": "1일 전"
-    },
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "title": "Samsung Electronics and SK hynix regain ‘200,000·1,300,000’ intraday···Are foreign investors back? - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsU0dvN051ZDlIcG9Kc05PN29EX1FrRndnc1NfN0JZdHNrSGNEbWtNZG5NOWxHSTFCSTNGbERSY2RoMnpvRmN4WE1wcU5Mb211NDJSdElvU1pBQVVSa0E?oc=5",
-      "source": "경향신문",
-      "published": "12-02 17:19",
-      "published_iso": "2026-12-02T08:19:00+00:00",
-      "age": "1일 전"
+      "age": "2일 전"
     },
     {
       "ticker": "INTC",
@@ -329,7 +349,7 @@
       "source": "FinanceFeeds",
       "published": "12-02 17:00",
       "published_iso": "2026-12-02T08:00:26+00:00",
-      "age": "1일 전"
+      "age": "2일 전"
     },
     {
       "ticker": "INTC",
@@ -339,7 +359,7 @@
       "source": "Mitrade",
       "published": "12-02 17:00",
       "published_iso": "2026-12-02T08:00:00+00:00",
-      "age": "1일 전"
+      "age": "2일 전"
     },
     {
       "ticker": "487230",
@@ -364,6 +384,16 @@
     {
       "ticker": "379800",
       "name": "KODEX 미국S&P500",
+      "title": "증시 반등에 엇갈린 베팅…개인은 ‘곱버스’, 외국인은 레버리지 - 산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84RFNsMFpMeC1vMEhGbnVEWVF3aS1qQnhWVE9pd1BibEw3Q3I4Z2VLbzJRaVlrYWZxTmF6YXZTbkkxcGhWdnJaTlU5bk1HZEc3b2xwVk5XbzlVOHhVd1VldUE2ZnJObWE4RjN6NFhBNlhjTlNF0gF0QVVfeXFMTzhEU2wwWkx4LW8wSEZudURZUXdpLWpCeFZUT2l3UGJsTDdDcjhnZUtvMlFpWWthZnFOYXphdlNuSTFwaFZ2clpOVTluTUdkRzdvbHBWTldvOVU4eFV3VWV1QTZmck5tYThGM3o0WEE2WGNOU0U?oc=5",
+      "source": "산경투데이",
+      "published": "12-02 11:53",
+      "published_iso": "2026-12-02T02:53:14+00:00",
+      "age": "2일 전"
+    },
+    {
+      "ticker": "379810",
+      "name": "KODEX 미국나스닥100",
       "title": "증시 반등에 엇갈린 베팅…개인은 ‘곱버스’, 외국인은 레버리지 - 산경투데이",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84RFNsMFpMeC1vMEhGbnVEWVF3aS1qQnhWVE9pd1BibEw3Q3I4Z2VLbzJRaVlrYWZxTmF6YXZTbkkxcGhWdnJaTlU5bk1HZEc3b2xwVk5XbzlVOHhVd1VldUE2ZnJObWE4RjN6NFhBNlhjTlNF0gF0QVVfeXFMTzhEU2wwWkx4LW8wSEZudURZUXdpLWpCeFZUT2l3UGJsTDdDcjhnZUtvMlFpWWthZnFOYXphdlNuSTFwaFZ2clpOVTluTUdkRzdvbHBWTldvOVU4eFV3VWV1QTZmck5tYThGM3o0WEE2WGNOU0U?oc=5",
       "source": "산경투데이",
@@ -422,6 +452,26 @@
       "age": "2일 전"
     },
     {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "title": "브로드컴 5% 넘게 오르며 반도체 업종 랠리 주도 : 기업주식정보 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SSlZ2Mk5NcXdUVGhhTVl2UEJxTmZjNGlNcEdWZThrOUFpR01Rdnktc0dNTWFVS0cwRzNhclFhdTNiaVlUMTJ2bnFORQ?oc=5",
+      "source": "재경일보",
+      "published": "12-02 09:36",
+      "published_iso": "2026-12-02T00:36:04+00:00",
+      "age": "2일 전"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "title": "AMD, 웨이모와 다년 계약 체결하며 주가 8%대 급등 - شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqbGRKeVUxS2ZTcEl0aTNXMGhnTHZxTW5Ld3gtTDdVM1pIcUxPVmRYR0dsbnV5TUhwbHY1Y29FS3N0TDAySkY5UDgydVcwb2lHeWtR?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "published": "12-02 09:09",
+      "published_iso": "2026-12-02T00:09:00+00:00",
+      "age": "2일 전"
+    },
+    {
       "ticker": "368590",
       "name": "RISE 미국나스닥100",
       "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 연합뉴스",
@@ -439,16 +489,6 @@
       "source": "Investing.com 한국어",
       "published": "12-02 08:35",
       "published_iso": "2026-12-01T23:35:00+00:00",
-      "age": "2일 전"
-    },
-    {
-      "ticker": "005380",
-      "name": "현대자동차",
-      "title": "현대차, 연말연시 캠페인 ‘현대 위시 테일’ 시작 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tTdDh1NVB6WU1vVWNiQW5DN0lwUlYtQkVfZmVEaWpOSEtHcFdkSzc5WWphaDJlTnNkM1VqajNLdDVNMHlwR2J0U3dJUW85NFgzZmkyclQ5OHdCMWtKVVluUjUtWUR2N3otdG4zOTlfbHN6UF9LY1ZReU9TS1JTRlR0STE1TV8zRWgwSHVDellzZ19BV0JpY2FLR25jNzFvR3c?oc=5",
-      "source": "Hyundai Motor Group",
-      "published": "12-02 08:30",
-      "published_iso": "2026-12-01T23:30:00+00:00",
       "age": "2일 전"
     },
     {
@@ -499,7 +539,7 @@
       "source": "TradingKey",
       "published": "12-01 23:48",
       "published_iso": "2026-12-01T14:48:58+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
     },
     {
       "ticker": "AMD",
@@ -509,17 +549,7 @@
       "source": "TradingView",
       "published": "12-01 23:11",
       "published_iso": "2026-12-01T14:11:21+00:00",
-      "age": "2일 전"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "title": "\"인텔에 이어…트럼프 행정부, 엔비디아 지분 인수 검토\" | - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NM2otMmFjRy1GbHB0aXctZFA5bjF1aDVNbi01WTBfZy1sTjZFT19DZ19tbTVLUnVtWTY4anBoUGtSUVh6Y1VmMW9pV201Z1I1VlhlYzJWR0lVMnphOUNlaDFBcWd6S2g0QzYwdWdmVjhCWHVG?oc=5",
-      "source": "연합인포맥스",
-      "published": "12-01 21:28",
-      "published_iso": "2026-12-01T12:28:12+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
     },
     {
       "ticker": "COST",
@@ -529,7 +559,17 @@
       "source": "코인리더스",
       "published": "12-01 21:05",
       "published_iso": "2026-12-01T12:05:36+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation",
+      "title": "`부지임대' 코스트코 입점 돌파구 될까 - 충청타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWQlVjRWJId2JoZGpqaG9hcEZoUGhPVW00T2F4aUJYU3NLQ0ZpMklMdk93UzhNeDBROEVRejVKVElkbDB4VzROU1JCMm5uTlFmQWpyYkRmQVM4T3pSQm1rOVVmWDFIZUJY?oc=5",
+      "source": "충청타임즈",
+      "published": "12-01 19:44",
+      "published_iso": "2026-12-01T10:44:00+00:00",
+      "age": "3일 전"
     },
     {
       "ticker": "489250",
@@ -539,7 +579,7 @@
       "source": "뉴시스",
       "published": "12-01 17:41",
       "published_iso": "2026-12-01T08:41:29+00:00",
-      "age": "2일 전"
+      "age": "3일 전"
     },
     {
       "ticker": "458730",
@@ -572,33 +612,13 @@
       "age": "3일 전"
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "title": "모건스탠리, 최선호주에서 엔비디아 빼고 브로드컴 | - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5NkV0WGlPME1oWmYyYlZvb0JOS3lOTDNYZFFWTS0xM09rOU9jSHliZ0xyYjEzSGRLU0NHRTRXWjVpbWw2QzFsQUk3X0haaFprOUxVM21jUHUzNUxqVy1CcE5KaDFZVVE3UHlEYlFyM0FHR0xo?oc=5",
-      "source": "연합인포맥스",
-      "published": "12-01 13:24",
-      "published_iso": "2026-12-01T04:24:42+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "QQQM",
-      "name": "Invesco NASDAQ 100 ETF",
-      "title": "미래에셋운용, 미국 3대 지수 담은 ETF 출시…S&P500·나스닥100·배당주 투자 - 핸드메이커",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xcTg3bERPVjV2M0NlQk13NUYyT2k4aGpOM1V4NEdhdFJMMVNVVF9IMi0yY2xjOTJyVHV1elpna2VuZGRLMWF6OFdrLUNUZWhnd3FmRHdtdERfc05TeXUxZmlVZmhucjdyNjRj0gFrQVVfeXFMTXFxODdsRE9WNXYzQ2VCTXc1RjJPaThoak4zVXg0R2F0UkwxU1VUX0gyLTJjbGM5MnJUdXV6WmdrZW5kZEsxYXo4V2stQ1RlaGd3cWZEd210RF9zTlN5dTFmaVVmaG5yN3I2NGM?oc=5",
-      "source": "핸드메이커",
-      "published": "12-01 09:08",
-      "published_iso": "2026-12-01T00:08:06+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "VOO",
-      "name": "Vanguard S&P 500 ETF",
-      "title": "미래에셋운용, 미국 3대 지수 담은 ETF 출시…S&P500·나스닥100·배당주 투자 - 핸드메이커",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xcTg3bERPVjV2M0NlQk13NUYyT2k4aGpOM1V4NEdhdFJMMVNVVF9IMi0yY2xjOTJyVHV1elpna2VuZGRLMWF6OFdrLUNUZWhnd3FmRHdtdERfc05TeXUxZmlVZmhucjdyNjRj0gFrQVVfeXFMTXFxODdsRE9WNXYzQ2VCTXc1RjJPaThoak4zVXg0R2F0UkwxU1VUX0gyLTJjbGM5MnJUdXV6WmdrZW5kZEsxYXo4V2stQ1RlaGd3cWZEd210RF9zTlN5dTFmaVVmaG5yN3I2NGM?oc=5",
-      "source": "핸드메이커",
-      "published": "12-01 09:08",
-      "published_iso": "2026-12-01T00:08:06+00:00",
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "title": "[We Do Together] 실험실의 기술을 양산 라인으로… 트리니티 팹과 분석 · 측정 지원센터 - SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Z2poeHp1UHVWWTk2Y1hpMzR6VEkzYWlPU2F3cTlkYnJTVjlHNFNYZUZINFdWNmVuOURFOW5VZ1V0Q0NDLVUzLS1obGZkM0lEQm1DTHM3OTlPQ0pp?oc=5",
+      "source": "SK hynix",
+      "published": "12-01 11:19",
+      "published_iso": "2026-12-01T02:19:54+00:00",
       "age": "3일 전"
     },
     {
@@ -612,6 +632,16 @@
       "age": "3일 전"
     },
     {
+      "ticker": "005380",
+      "name": "현대자동차",
+      "title": "현대차그룹, ‘EV 충전 시작 속도 개선 기술’ 국내 충전기 제조사로 확대 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ2REOElRSXN1cU05anVJOWk3d2NYWmVkR3lfSzl4dDBrcmRzdnV2Tm5YajdRY2k5eVVCdGFWcFhBOEhTRUFPVDRma2JYYUY4WVk4Yk5idkFtU25GbHc5NmxFXzIxVktIbWJBUnp2T3ZWOHItdFhKRGYtQkUwMXV6TTYxeTBTQ3NDYXJHOHRDYnJOVDhyQUlWakx1ZUNEb1BJc2I1eFBWcldPaURFWU51ZUxpak1IYkU?oc=5",
+      "source": "Hyundai Motor Group",
+      "published": "12-01 08:30",
+      "published_iso": "2026-11-30T23:30:00+00:00",
+      "age": "3일 전"
+    },
+    {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
       "title": "스페이스X(SPCX)·테슬라(TSLA), 합병 가격표 공개...\"주당 480달러 앞 시험대\" - 코인리더스",
@@ -619,36 +649,6 @@
       "source": "코인리더스",
       "published": "12-01 08:30",
       "published_iso": "2026-11-30T23:30:00+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "379800",
-      "name": "KODEX 미국S&P500",
-      "title": "시장 흐름에 맞춰 알아서 분할매매…3년 수익률 74.6% - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04dDNwV0lVTkxLdWJ4SzRBd3Q2Y2ZNT0lTYlRGNzBBZ2ktbEFHYXZTX1IyMEFEUHBrS1VSN3kzU0pjekhhNURsbmJMTTFNU1l6bjN6RWlFX2cxYUxHUjJmV2ozeGM1R2xxMmZ6ekZR0gFuQVVfeXFMTTh0M3BXSVVOTEt1YnhLNEF3dDZjZk1PSVNiVEY3MEFnaS1sQUdhdlNfUjIwQURQcGtLVVI3eTNTSmN6SGE1RGxuYkxNMU1TWXpuM3pFaUVfZzFhTEdSMmZXajN4YzVHbHEyZnp6RlE?oc=5",
-      "source": "머니투데이",
-      "published": "12-01 06:30",
-      "published_iso": "2026-11-30T21:30:00+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "379810",
-      "name": "KODEX 미국나스닥100",
-      "title": "시장 흐름에 맞춰 알아서 분할매매…3년 수익률 74.6% - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRVFFLQ1pZSGtvMzM5dWJyX0ZUNzhhU1hJQUtVaTZVNVdSZGthX2VZeEtSYkhvUC1uQlVpdy1oM2luZlR5QTdOV1FGXzFTQ3FvakQ4cU5LM21NaDZJcUFZV1ZsUHB6bVFD0gFuQVVfeXFMTTh0M3BXSVVOTEt1YnhLNEF3dDZjZk1PSVNiVEY3MEFnaS1sQUdhdlNfUjIwQURQcGtLVVI3eTNTSmN6SGE1RGxuYkxNMU1TWXpuM3pFaUVfZzFhTEdSMmZXajN4YzVHbHEyZnp6RlE?oc=5",
-      "source": "머니투데이",
-      "published": "12-01 06:30",
-      "published_iso": "2026-11-30T21:30:00+00:00",
-      "age": "3일 전"
-    },
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "title": "SK Hynix Reportedly Targets Ohio DRAM Fab Construction This Year, Says No Plans Finalized - 알파경제",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ONFhYN2Ftdkt6NUUzdEVFbkxNY21NdG5BNzVPdG8zb0Q1TXZsTVMtZS1WZTAwQmJNN1pvaVgwZDBxVjN5LXNKejh6NXVqN0RHSUZLWTFJTDU0eTluYkhoRkd4SzNXZ1l3UUtLOUxn?oc=5",
-      "source": "알파경제",
-      "published": "12-01 06:00",
-      "published_iso": "2026-11-30T21:00:00+00:00",
       "age": "3일 전"
     },
     {
@@ -679,7 +679,7 @@
       "source": "Investing.com 한국어",
       "published": "12-01 01:16",
       "published_iso": "2026-11-30T16:16:00+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "GOOG",
@@ -689,7 +689,7 @@
       "source": "TradingKey",
       "published": "12-01 00:17",
       "published_iso": "2026-11-30T15:17:15+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "CAT",
@@ -699,7 +699,7 @@
       "source": "TradingKey",
       "published": "12-01 00:16",
       "published_iso": "2026-11-30T15:16:52+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "GOOG",
@@ -709,7 +709,7 @@
       "source": "TradingKey",
       "published": "12-01 00:16",
       "published_iso": "2026-11-30T15:16:50+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "458730",
@@ -719,7 +719,7 @@
       "source": "CEO스코어데일리",
       "published": "11-30 17:39",
       "published_iso": "2026-11-30T08:39:35+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "SNDK",
@@ -729,7 +729,7 @@
       "source": "FinanceFeeds",
       "published": "11-30 17:00",
       "published_iso": "2026-11-30T08:00:36+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "TSLA",
@@ -739,7 +739,7 @@
       "source": "Mitrade",
       "published": "11-30 17:00",
       "published_iso": "2026-11-30T08:00:00+00:00",
-      "age": "3일 전"
+      "age": "4일 전"
     },
     {
       "ticker": "489250",
@@ -755,7 +755,7 @@
       "ticker": "379800",
       "name": "KODEX 미국S&P500",
       "title": "코스피 급락에 ETF도 손바뀜… '코덱스200' 1위 내줬다 - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSSjM0NFRwZHB3RVEtbW5saXdXaUY2cm9zUmlIdXd0RFRWVHR1UUNrU1QtMmFxYkJBdnRhSFlGdTBDVGNCUUpBTHRhdnQ1UWEteUxFdnAwMGRmbl9UMkxaZ1F0RlpXZlp4dzN3bUREWHQwUGZT0gF0QVVfeXFMUFJKMzQ0VHBkcHdFUS1tbmxpd1dpRjZyb3NSaUh1d3REVFZUdHVRQ2tTVC0yYXFiQkF2dGFIWUZ1MENUY0JRSkFMdGF2dDVRYS15TEV2cDAwZGZuX1QyTFpnUXRGWldmWnh3M3dtRERYdDBQZlM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESXNqTjhid2RybGExRm5fS2tOLU5ZUGdRbURyZFhBLUpFWG9KMEJTdGdjV3dlaUQ0bXFiTHJaLUdVRHJOSExPRzRnSF9yTThGbEtYc1NQMXJLTi1BS2p6aDYzWGZfWC1tc1BTaG9tYnnSAXRBVV95cUxQUkozNDRUcGRwd0VRLW1ubGl3V2lGNnJvc1JpSHV3dERUVlR0dVFDa1NULTJhcWJCQXZ0YUhZRnUwQ1RjQlFKQUx0YXZ0NVFhLXlMRXZwMDBkZm5fVDJMWmdRdEZaV2ZaeHczd21ERFh0MFBmUw?oc=5",
       "source": "IT조선",
       "published": "11-30 15:23",
       "published_iso": "2026-11-30T06:23:50+00:00",
@@ -765,20 +765,10 @@
       "ticker": "489250",
       "name": "KODEX 미국배당다우존스",
       "title": "코스피 급락에 ETF도 손바뀜… '코덱스200' 1위 내줬다 - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSSjM0NFRwZHB3RVEtbW5saXdXaUY2cm9zUmlIdXd0RFRWVHR1UUNrU1QtMmFxYkJBdnRhSFlGdTBDVGNCUUpBTHRhdnQ1UWEteUxFdnAwMGRmbl9UMkxaZ1F0RlpXZlp4dzN3bUREWHQwUGZT0gF0QVVfeXFMUFJKMzQ0VHBkcHdFUS1tbmxpd1dpRjZyb3NSaUh1d3REVFZUdHVRQ2tTVC0yYXFiQkF2dGFIWUZ1MENUY0JRSkFMdGF2dDVRYS15TEV2cDAwZGZuX1QyTFpnUXRGWldmWnh3M3dtRERYdDBQZlM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESXNqTjhid2RybGExRm5fS2tOLU5ZUGdRbURyZFhBLUpFWG9KMEJTdGdjV3dlaUQ0bXFiTHJaLUdVRHJOSExPRzRnSF9yTThGbEtYc1NQMXJLTi1BS2p6aDYzWGZfWC1tc1BTaG9tYnnSAXRBVV95cUxQUkozNDRUcGRwd0VRLW1ubGl3V2lGNnJvc1JpSHV3dERUVlR0dVFDa1NULTJhcWJCQXZ0YUhZRnUwQ1RjQlFKQUx0YXZ0NVFhLXlMRXZwMDBkZm5fVDJMWmdRdEZaV2ZaeHczd21ERFh0MFBmUw?oc=5",
       "source": "IT조선",
       "published": "11-30 15:23",
       "published_iso": "2026-11-30T06:23:50+00:00",
-      "age": "4일 전"
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "title": "투자자들은 GE Vernova(GEV)의 실적 전망 상향 조정과 자사주 매입 소식에 어떻게 반응하고 있는가 - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDN6ZHdhaE42Z0hRdkh5ZWJ2VlV1SmdNS1hxdjgzeHNmZVhvSEdJR204MlFLUWxQR3ltLTlndFdPZWFWWmU5aWNkNGN2ZWhWcENiY0JCNjlsNVprLXRQNGJINUYxNGVoTkJYcnk0bGg5RG96eUwyQ1pQQVhIdGYxb2IxN1N4bjdINlB3RHFXVDdvU1RxYUxJMzh30gGaAUFVX3lxTE9MM3pkd2FoTjZnSFF2SHllYnZWVXVKZ01LWHF2ODN4c2ZlWG9IR0lHbTgyUUtRbFBHeW0tOWd0V09lYVZaZTlpY2Q0Y3ZlaFZwQ2JjQkI2OWw1WmstdFA0Ykg1RjE0ZWhOQlhyeTRsaDlEb3p5TDJDWlBBWEh0ZjFvYjE3U3huN0g2UHdEcVdUN29TVHFhTEkzOHc?oc=5",
-      "source": "Simply Wall St",
-      "published": "11-30 15:09",
-      "published_iso": "2026-11-30T06:09:42+00:00",
       "age": "4일 전"
     },
     {
@@ -832,6 +822,26 @@
       "age": "4일 전"
     },
     {
+      "ticker": "QQQM",
+      "name": "Invesco NASDAQ 100 ETF",
+      "title": "금융권 ‘TIGER 미국3개지수액티브 ETF’ 출시...투자 진단 서비스 ‘트렌드’ 오픈 - 여성소비자신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14N1VQTU9qUVRGQW1tbXNyUFN3NlhGcXJkdGtaRXFaalQ3dmlOMFNKcFk5N2NOWDhTU1YzS1ZiN1h5SGhlQUpISUItSTJZN0RMNGF4Q0dhT2ZUMkFDM1I3NGFIMFBtQQ?oc=5",
+      "source": "여성소비자신문",
+      "published": "11-30 13:14",
+      "published_iso": "2026-11-30T04:14:46+00:00",
+      "age": "4일 전"
+    },
+    {
+      "ticker": "379800",
+      "name": "KODEX 미국S&P500",
+      "title": "\"20만원 들던 투자, 1만원이면 된다\"…미래에셋의 ETF 승부수 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90alV6X0dHaHhCMmhCS1NvZmpwM05IdWdENlRJTjRWdW5RSlQwYk1EY1Y3dE5reTE5S2VJSnpsLWJwYVJqeVVkSHRqbGtudFlWdHlIYTlqY29KUQ?oc=5",
+      "source": "한국경제",
+      "published": "11-30 12:44",
+      "published_iso": "2026-11-30T03:44:39+00:00",
+      "age": "4일 전"
+    },
+    {
       "ticker": "489250",
       "name": "KODEX 미국배당다우존스",
       "title": "\"20만원 들던 투자, 1만원이면 된다\"…미래에셋의 ETF 승부수 - 한국경제",
@@ -842,10 +852,20 @@
       "age": "4일 전"
     },
     {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "title": "미래에셋자운용, 미국 대표 3개 지수 담은 ETF 출시…4대4대2 분산투자 - 직썰",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TTHhVczZ0VzhLOGNWVGtrVzZzb2pmUGlZLWZ4VC1SVkhKckdUVnN5TWk0bGVHTU5PSVUtQ2dPSlh4bV9xTkdEVFhkLVBIRnJ2Y3IzRUk1RFNuT1AtWV9kYWpVZkIzQWlJOTAxNdIBbEFVX3lxTE5TTHhVczZ0VzhLOGNWVGtrVzZzb2pmUGlZLWZ4VC1SVkhKckdUVnN5TWk0bGVHTU5PSVUtQ2dPSlh4bV9xTkdEVFhkLVBIRnJ2Y3IzRUk1RFNuT1AtWV9kYWpVZkIzQWlJOTAxNQ?oc=5",
+      "source": "직썰",
+      "published": "11-30 11:35",
+      "published_iso": "2026-11-30T02:35:30+00:00",
+      "age": "4일 전"
+    },
+    {
       "ticker": "458730",
       "name": "TIGER 미국배당다우존스",
       "title": "미국 대표 3개 지수, ETF 하나로 담는다…미래에셋 ‘TIGER 미국3개지수액티브’ 출시 - 데일리e뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FX1ZPMEFsVzFQZkRRSWx5WUJTN1NlTm04M3NTN1cwcWhoMnJxRDNNUTZlckJRcDVYLVBmaThCQW94VS1hU0RCOFAtakpCSGZ2RFJBMXptVGdNajhVZmlIUElQQXpBdFZGVjZRQ3lqSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wYzN4c2FRbmF4N2VqeVhLbmRLTkNPSlhFRm1YYi02U1RUaUJRVldwbWJoenpOQUpvZk9VWEV3VWI1Nk11bzEyT2dpbHBkalFMRWhVTWNoZmZ0d09WbXctUFI4Smt1QkQ1V0E?oc=5",
       "source": "데일리e뉴스",
       "published": "11-30 10:50",
       "published_iso": "2026-11-30T01:50:00+00:00",
@@ -919,7 +939,7 @@
       "source": "Simply Wall St",
       "published": "11-30 01:10",
       "published_iso": "2026-11-29T16:10:06+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "0072R0",
@@ -929,7 +949,7 @@
       "source": "쿠키뉴스",
       "published": "11-29 23:19",
       "published_iso": "2026-11-29T14:19:18+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "379780",
@@ -939,7 +959,7 @@
       "source": "매일경제 마켓",
       "published": "11-29 17:05",
       "published_iso": "2026-11-29T08:05:37+00:00",
-      "age": "4일 전"
+      "age": "5일 전"
     },
     {
       "ticker": "AMD",
@@ -959,7 +979,7 @@
       "source": "뉴닉",
       "published": "11-28 20:02",
       "published_iso": "2026-11-28T11:02:22+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "368590",
@@ -969,7 +989,7 @@
       "source": "뉴닉",
       "published": "11-28 20:02",
       "published_iso": "2026-11-28T11:02:22+00:00",
-      "age": "5일 전"
+      "age": "6일 전"
     },
     {
       "ticker": "TSM",
@@ -979,26 +999,6 @@
       "source": "TIKR.com",
       "published": "11-28 18:33",
       "published_iso": "2026-11-28T09:33:45+00:00",
-      "age": "5일 전"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "title": "미국의 제한에도 불구하고 중국의 Nvidia AI 칩 접근은 계속될까? - IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQRHA3UXZMcWcyTmUyeHhPYno3Zk9DUHVueEdSZW52QkRzLXNTc0ZVcEdhR0Q2OUFJTWhKQmxrN2llR0NlbGxqaXBqQWVQNUNISjlQUThvNng3MzdDMnVUcjkzbTVjOE5IVTFJY21WRlJwakFjd3ZtOWszMVJiSl9ReXBUbG40WjhYMXR3ZTA3aUxtQ3hvVnFJNC1MNXZuNUdEcE5uQ2twN0JaV1NvbXMyUHZkVFA2TjAxZ2tMUlVXLW5fZENQaEVGWnlIMS1za1NEM0FjZVkxR05odkNaRWk4blBuOFBvd0J1QTJFNGpWbHczTmFEa2UtN1RFQy11M19ENlduNEdYTDNCcDh0TC1lb0RTNUs1YjFnS21KSmdsN20yM21KYVVWMjBfSXBzbGFGNEFPd1NUbV9Ec1pDVlBIRFhjbVJ2dEtETXkwVEZ4aGRiWTNSQWVOSkdPYmRuTUJQV0tUZHNqSVZJYkNIRDlQT2tiREw?oc=5",
-      "source": "IDNFinancials",
-      "published": "11-28 10:00",
-      "published_iso": "2026-11-28T01:00:00+00:00",
-      "age": "6일 전"
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "title": "Advanced Micro Devices Inc (AMD) 주식 움직였습니다 상승 3.04%에 11월27일: 변동 원인 - TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDZiS0ZLbjU2d1E2dmVyUnNwTDl2ZnFxRVV6RG9MZF9YU2dGV3NqRl9PdUZtb0pHaVJ6MlRYNVktUldaRW00Z1l1Q3lEWnl2Y2NHNDdzeTlhUEk5Y0ZNcmdqNHdyZWFlRW1tTVdCTnM1b0ZEdlFoaUlBT0ZjdW8tSlozWE4zd19UZE1rU0hn?oc=5",
-      "source": "TradingKey",
-      "published": "11-28 02:17",
-      "published_iso": "2026-11-27T17:17:39+00:00",
       "age": "6일 전"
     }
   ]
